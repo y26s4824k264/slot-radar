@@ -5,6 +5,7 @@ export interface PartnerCard {
   description: string;
   cta: string;
   url: string;
+  sponsored?: boolean;
 }
 
 export const APIFY_SLOT_RADAR_URL =
@@ -12,8 +13,8 @@ export const APIFY_SLOT_RADAR_URL =
 
 /**
  * Zero-dead-link monetization cards.
- * Replace `partner-esim` / `partner-fintech` URLs with approved Impact.com / CJ Affiliate
- * tracking links once onboarded (withdrawals via WorldFirst).
+ * Active CJ Affiliate partner links (payout via Payoneer) use `sponsored: true`
+ * and render with `rel="sponsored noopener noreferrer"`.
  */
 export const SLOT_RADAR_PARTNERS: PartnerCard[] = [
   {
@@ -35,12 +36,13 @@ export const SLOT_RADAR_PARTNERS: PartnerCard[] = [
     url: 'https://y26s4824k264.github.io/eu-jp-calculators/',
   },
   {
-    id: 'partner-einvoice',
-    badge: 'EU 2027 B2B Compliance',
-    title: 'EuroInvoiceCheck (XRechnung & Factur-X EN 16931)',
+    id: 'partner-surfshark',
+    badge: 'Partner · Travel Privacy',
+    title: 'Surfshark VPN for Airports, Hotels & Remote Access',
     description:
-      'Validate, inspect, and generate compliant European 2027 e-invoices 100% locally in your browser with zero server uploads.',
-    cta: 'Open EuroInvoiceCheck →',
-    url: 'https://y26s4824k264.github.io/euro-invoice-check/',
+      'Protect travel bookings, banking, and sensitive accounts on airport or hotel Wi-Fi across unlimited devices. (Affiliate link — we may earn a commission at no extra cost to you.)',
+    cta: 'Visit Surfshark →',
+    url: 'https://www.kqzyfj.com/click-101948434-15438547',
+    sponsored: true,
   },
 ];
